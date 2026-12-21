@@ -12,8 +12,8 @@ repositories {
 
 dependencies {
     compileOnly("me.clip:placeholderapi:2.12.3")
-    compileOnly("io.th0rgal:oraxen:1.190.0")
-    compileOnly("com.github.LoneDev6:API-ItemsAdder:3.6.3-beta-14")
+    compileOnly("io.th0rgal:oraxen:1.222.1")
+    compileOnly("beer.devs:itemsadder-api:4.0.18-beta-10")
 
     implementation(project(":api"))
 

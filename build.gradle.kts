@@ -4,11 +4,11 @@ plugins {
     id("com.gradleup.shadow") version("latest.release") apply false
     id("io.papermc.hangar-publish-plugin") version("latest.release") apply false
     id("com.modrinth.minotaur") version("latest.release") apply false
-    id("io.papermc.paperweight.userdev") version ("latest.release") apply false
+    id("io.papermc.paperweight.userdev") version("latest.release") apply false
 }
 
 group = "me.lucaaa"
-version = "1.7.2"
+version = "1.7.3"
 
 extra.set("releaseInfo", getReleaseData(project.version))
 
@@ -44,7 +44,7 @@ subprojects {
 
     dependencies {
         compileOnly("org.spigotmc:spigot-api:1.19.4-R0.1-SNAPSHOT")
-        compileOnly("io.netty:netty-all:4.2.17.Final")
+        compileOnly("io.netty:netty-all:4.2.22.Final")
         implementation("net.kyori:adventure-api:5.2.0")
         implementation("net.kyori:adventure-text-minimessage:5.2.0")
         implementation("net.kyori:adventure-text-serializer-legacy:5.2.0")

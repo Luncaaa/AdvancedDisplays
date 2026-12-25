@@ -50,7 +50,7 @@ body:
       options:
         - Paper
         - Spigot
-        - Bukkit
+        - Folia
         - Other
     validations:
       required: true
@@ -58,7 +58,7 @@ body:
     id: minecraft-version
     attributes:
       label: Minecraft version
-      placeholder: 1.21.5
+      placeholder: 1.21
     validations:
       required: true
   #- type: dropdown
